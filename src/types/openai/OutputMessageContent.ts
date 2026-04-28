@@ -1,0 +1,4 @@
+
+
+export interface OutputMessageContent {
+}

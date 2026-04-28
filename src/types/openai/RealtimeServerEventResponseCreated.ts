@@ -1,0 +1,22 @@
+
+
+import { RealtimeResponse } from './RealtimeResponse';
+
+
+
+/**
+ * Returned when a new Response is created. The first event of response creation,
+where the response is in an initial state of `in_progress`.
+
+ */
+export interface RealtimeServerEventResponseCreated {
+  /**
+   * The unique ID of the server event.
+   */
+  event_id: string;
+  response: RealtimeResponse;
+  /**
+   * The event type, must be `response.created`.
+   */
+  type: string;
+}
